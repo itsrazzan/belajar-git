@@ -3,7 +3,7 @@
 Repo demo workshop: latihan fork dan Pull Request dengan membuat satu halaman HTML.
 
 - Live: https://itsrazzan.github.io/belajar-git/
-- Vercel: https://belajar-git.vercel.app
+- Vercel: https://belajar-git-delta.vercel.app
 
 ## Cara ikut
 
