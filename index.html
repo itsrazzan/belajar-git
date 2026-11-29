@@ -17,14 +17,24 @@
       color: #e2e8f0;
       text-align: center;
     }
-    h1 { margin: 0 0 8px; font-size: clamp(2rem, 8vw, 3rem); }
+    main { display: grid; gap: 18px; justify-items: center; }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 3rem); }
     #pesan { margin: 0; font-size: clamp(1rem, 4vw, 1.25rem); color: #94a3b8; }
+    a {
+      color: #7dd3fc;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(125, 211, 252, 0.45);
+      padding-bottom: 2px;
+    }
+    a:hover, a:focus-visible { border-bottom-color: #7dd3fc; }
   </style>
 </head>
 <body>
   <main>
     <h1>Belajar Git</h1>
     <p id="pesan">Belajar Git itu mudah.</p>
+    <a href="participants/">Lihat halaman peserta</a>
   </main>
 </body>
 </html>
